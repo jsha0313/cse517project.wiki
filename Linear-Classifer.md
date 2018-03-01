@@ -3,5 +3,6 @@ We implemented:
 
 MultinomialLogRegression.py
 - Multiclass classification that used built-in function and newton-cg as solver
+
 LogisticRegression.py
 - Binary classification that used built-in function on binary classified wine datasets
