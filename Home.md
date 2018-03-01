@@ -4,3 +4,5 @@ In this Application Project (SP18 CSE557 WUSTL Machine Learning course), we stri
 *This list will be updated as we explore and evaluate more models.*
 * Linear Classifier
 * Decision Tree
+
+## Applications
