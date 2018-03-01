@@ -6,3 +6,11 @@ In this Application Project (SP18 CSE557 WUSTL Machine Learning course), we stri
 * Decision Tree
 
 ## Applications
+We can use this algorithm to provide a method for chefs, restaurant owners, hotel managers, and etc. to chose and evaluate wine to serve.
+
+### Contributors:
+* Jae Sang Ha
+* Ryun Han
+* Andy Dohoon Kim
+* Nigel Kim
+* Annie Lee
