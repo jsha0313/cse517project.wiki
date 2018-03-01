@@ -17,3 +17,6 @@ Output variable (based on sensory data):
 1. quality (score between 0 and 10)
 
 **To Note:** the dataset's outputs are centered around the mean of 5, and does not include values outside of range [3, 8].
+
+## Data Analysis
+[Visualization using Parallel Coordinates](https://www.openprocessing.org/sketch/516216)
