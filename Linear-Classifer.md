@@ -3,9 +3,10 @@ We implemented:
 
 MultinomialLogRegression.py
 - Multiclass classification that used built-in function and newton-cg as solver
-Multiclass Logistic regression Train Accuracy :: 0.5576407506702413
-Multiclass Logistic regression Test Accuracy :: 0.55625
-CV-prediction error rate :: [ 0.50617284  0.61490683  0.52795031  0.50625     0.5375      0.6375      0.5
+Results:
+1. Multiclass Logistic regression Train Accuracy :: 0.5576407506702413
+2. Multiclass Logistic regression Test Accuracy :: 0.55625
+3. CV-prediction error rate :: [ 0.50617284  0.61490683  0.52795031  0.50625     0.5375      0.6375      0.5
   0.525       0.53797468  0.51592357]
 
 LogisticRegression.py
