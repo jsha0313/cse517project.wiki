@@ -8,7 +8,6 @@
 
 ```
 >> python kernelSVM.py <DATASET_PATH> <RUN INFILE BOOLEAN>
-
 ```
 
 ### Example Output
