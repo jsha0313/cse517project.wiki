@@ -26,7 +26,7 @@ For the model evaluation, we first ran 10 rounds of 10-fold cross validation for
 The following are the results of the different model evaluations.  
 
 **kernelSVM vs adaBoost(n=10)**  
-For adaBoost, we used the parameter of 10, considering both heuristic efficiency and the time consumed for calculation.  
+_For adaBoost, we used the parameter of 10, considering both heuristic efficiency and the time consumed for calculation._  
 New degree of freedom: 192.98644434745617  
 Test T-Score: 8.303210942193562  
 Comparable T-score: 2.60154434562431  
