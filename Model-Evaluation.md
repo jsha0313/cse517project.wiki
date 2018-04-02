@@ -26,7 +26,8 @@ For the model evaluation, we first ran 10 rounds of 10-fold cross validation for
 The following are the results of the different model evaluations.  
 
 **kernelSVM vs adaBoost(n=10)**  
-_For adaBoost, we used the parameter of 10, considering both heuristic efficiency and the time consumed for calculation._  
+*For adaBoost, we used the parameter of 10, considering both heuristic efficiency and the time consumed for calculation.*
+  
 New degree of freedom: 192.98644434745617  
 Test T-Score: 8.303210942193562  
 Comparable T-score: 2.60154434562431  
@@ -39,7 +40,8 @@ Comparable T-score: 2.6102419259465246
 Significantly, kernelSVM.py is better than decisionTree.py / kernelSVM.py mean accuracy: 0.594957282 / decisionTree.py mean accuracy: 0.4644024291  
 
 **kernelSVM vs randomForest(n=8)**  
-For randomForest, we used the parameter of 8, considering both heuristic efficiency and the time consumed for calculation.  
+*For randomForest, we used the parameter of 8, considering both heuristic efficiency and the time consumed for calculation.*
+  
 New degree of freedom: 170.8970672086863  
 Test T-Score: 8.152562194950022  
 Comparable T-score: 2.6049033087764633  
@@ -52,7 +54,8 @@ Comparable T-score: 2.6009116454295658
 Statistically, no difference detected. But in this sample, kernelSVM.py is slightly better. kernelSVM.py mean accuracy: 0.594957282 / MultinomialLogRegression.py mean accuracy: 0.591203105  
 
 **kernelSVM vs GP** 
-For GP, we used the RBF kernel with gamma value 1, considering both heuristic efficiency and the time consumed for calculation. Matern kernel produces a slightly better (better in terms of 0.002) result, but it took too much time and made Python run out of the RAM.  
+*For GP, we used the RBF kernel with gamma value 1, considering both heuristic efficiency and the time consumed for calculation. Matern kernel produces a slightly better (better in terms of 0.002) result, but it took too much time and made Python run out of the RAM.*  
+
 New degree of freedom: 162.66801358426738  
 Test T-Score: 3.4043914446537302  
 Comparable T-score: 2.606390449865822  
