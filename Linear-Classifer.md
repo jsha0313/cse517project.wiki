@@ -42,12 +42,13 @@ Binary CV-prediction error rate :: [ 0.95652174  0.95652174  0.95652174  0.9625 
 * "Wine Quality" dataset imported from [UCI data repository](http://archive.ics.uci.edu/ml/datasets.html)
 
 ### Results
-*Multinomial Class*
+**Multinomial Class**  
 Average CV-values for Multinomial Logistic Regression:: 0.5409
 
 With the accuracies obtained from training and testing set, we figured that the approach of multiclass logistic regression is not an applicable linear classifier for the multiclass dataset. Hence, it is unavailable to compare the result of CV-average with the accuracies above.
 
-*Binary Class*
+
+**Binary Class**  
 Average of CV-values for Binary Logistic Regression:: 0.9612
 
 With the binary transformed classes, the linear classifier was easily adapted to the modified dataset. Hence, the accuracies obtained show that training accuracy is a bit higher than the testing accuracy. And, the average of CV-values is smaller than the training accuracy and bigger than the test accuracy. Generally, the CV-prediction underestimates the test accuracy; however, in this case, there are fluctuations of error rates for CV-prediction(some are higher than test error, some are lower).Linear classifier as binary logistic regressions results in better accuracy, hence we conclude that binary classes are much better classified with linear classifier. 
