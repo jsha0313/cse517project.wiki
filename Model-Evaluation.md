@@ -53,7 +53,7 @@ Test T-Score: 0.41469629349765436
 Comparable T-score: 2.6009116454295658   
 Statistically, no difference detected. But in this sample, kernelSVM.py is slightly better. kernelSVM.py mean accuracy: 0.594957282 / MultinomialLogRegression.py mean accuracy: 0.591203105  
 
-**kernelSVM vs GP** 
+**kernelSVM vs GP**  
 *For GP, we used the RBF kernel with gamma value 1, considering both heuristic efficiency and the time consumed for calculation. Matern kernel produces a slightly better (better in terms of 0.002) result, but it took too much time and made Python run out of the RAM.*  
 
 New degree of freedom: 162.66801358426738  
