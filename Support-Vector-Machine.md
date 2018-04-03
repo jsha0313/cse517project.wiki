@@ -30,22 +30,23 @@ SVM 3-class Classification Test Accuracy :: 0.854166666667
 ### Results  
 Before we just ran through the kernelized SVM, we normalized the dataset for both test/train, and cv sets.
 
-__1v1, 1vAll__
+__1v1, 1vAll__  
+
 **1 vs all**  
-SVM Multinomial Classification Train Accuracy :: 0.672028596962
-SVM Multinomial Classification Test Accuracy :: 0.647916666667
-SVM Multinomial CV-prediction error rate :: [ 0.48765432  0.62732919  0.53416149  0.53125     0.59375     0.725
-  0.63125     0.5875      0.62658228  0.60509554]
-SVM Multinomial CV-prediction error mean :: 0.59495728241
-SVM Multinomial CV-prediction error variance :: 0.00397048752315
+SVM Multinomial Classification Train Accuracy :: 0.602323503128  
+SVM Multinomial Classification Test Accuracy :: 0.560416666667  
+SVM Multinomial CV-prediction error rate :: [0.46296296 0.58385093 0.56521739 0.4375     0.5375     0.68125    0.6125     0.575      0.60759494 0.56687898]  
+SVM Multinomial CV-prediction error mean :: 0.563025520354  
+SVM Multinomial CV-prediction error variance :: 0.00454286478151  
+
 
 **1 vs 1**  
-SVM Multinomial Classification Train Accuracy :: 0.689901697945
-SVM Multinomial Classification Test Accuracy :: 0.616666666667
+SVM Multinomial Classification Train Accuracy :: 0.689901697945  
+SVM Multinomial Classification Test Accuracy :: 0.616666666667  
 SVM Multinomial CV-prediction error rate :: [ 0.48765432  0.62732919  0.53416149  0.53125     0.59375     0.725
-  0.63125     0.5875      0.62658228  0.60509554]
-SVM Multinomial CV-prediction error mean :: 0.59495728241
-SVM Multinomial CV-prediction error variance :: 0.00397048752315
+  0.63125     0.5875      0.62658228  0.60509554]  
+SVM Multinomial CV-prediction error mean :: 0.59495728241  
+SVM Multinomial CV-prediction error variance :: 0.00397048752315  
 
 1 vs 1 method seemed better both in performance and the time spent for calculation.
 
