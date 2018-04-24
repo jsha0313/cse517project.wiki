@@ -55,7 +55,7 @@ For neural network model training, we are not using cross validation for the fol
 We ran multiple trials with different parameters:  
 **Different activation functions**   
 
-**sigmoid**  
+**sigmoid**   
 Red wine loss: 8.161945e-05   
 Red wine average loss: 6.946336e-07  
 RMS error for the test set: 1  
@@ -65,7 +65,7 @@ White wine average loss: 7.8277117e-07
 RMS error for the test set: 1    
 
 
-**tanh**   
+**tanh**    
 Red wine loss: 0.00076973083  
 Red wine average loss: 6.5509007e-06  
 RMS error for the test set: 3  
@@ -75,7 +75,7 @@ White wine average loss: 2.2834267e-06
 RMS error for the test set: 2  
 
 
-**ReLU**  
+**ReLU**   
 Red wine loss: 8.13844e-05  
 Red wine average loss: 6.926332e-07  
 RMS error for the test set: 1  
@@ -86,7 +86,7 @@ RMS error for the test set: 1
 
 **Varying hidden units for DNN**  
 
-**[4, 4, 4, 4, 4]**  
+**[4, 4, 4, 4, 4]**   
 Red wine loss: 8.246084e-05  
 Red wine average loss: 7.017944e-07  
 RMS error for the test set: 1  
@@ -96,7 +96,7 @@ White wine average loss: 7.9001296e-07
 RMS error for the test set: 1  
 
 
-**[2, 2]** 
+**[2, 2]**  
 Red wine loss: 0.00029333698  
 Red wine average loss: 2.496485e-06  
 RMS error for the test set: 2  
